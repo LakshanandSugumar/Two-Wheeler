@@ -1,0 +1,33 @@
+[0.729s] Invoking command in '/home/vboxuser/Desktop/ros2_ws/src/my_robot_description': PYTHONPATH=/home/vboxuser/Desktop/ros2_ws/build/my_robot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vboxuser/Desktop/ros2_ws/install/my_robot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_description build --build-base /home/vboxuser/Desktop/ros2_ws/build/my_robot_description/build install --record /home/vboxuser/Desktop/ros2_ws/build/my_robot_description/install.log --single-version-externally-managed install_data
+[0.968s] running egg_info
+[0.972s] creating ../../build/my_robot_description/my_robot_description.egg-info
+[0.972s] writing ../../build/my_robot_description/my_robot_description.egg-info/PKG-INFO
+[0.972s] writing dependency_links to ../../build/my_robot_description/my_robot_description.egg-info/dependency_links.txt
+[0.972s] writing entry points to ../../build/my_robot_description/my_robot_description.egg-info/entry_points.txt
+[0.972s] writing requirements to ../../build/my_robot_description/my_robot_description.egg-info/requires.txt
+[0.973s] writing top-level names to ../../build/my_robot_description/my_robot_description.egg-info/top_level.txt
+[0.973s] writing manifest file '../../build/my_robot_description/my_robot_description.egg-info/SOURCES.txt'
+[0.974s] reading manifest file '../../build/my_robot_description/my_robot_description.egg-info/SOURCES.txt'
+[0.976s] writing manifest file '../../build/my_robot_description/my_robot_description.egg-info/SOURCES.txt'
+[0.977s] running build
+[0.977s] running build_py
+[0.978s] creating /home/vboxuser/Desktop/ros2_ws/build/my_robot_description/build
+[0.978s] creating /home/vboxuser/Desktop/ros2_ws/build/my_robot_description/build/lib
+[0.978s] creating /home/vboxuser/Desktop/ros2_ws/build/my_robot_description/build/lib/my_robot_description
+[0.978s] copying my_robot_description/__init__.py -> /home/vboxuser/Desktop/ros2_ws/build/my_robot_description/build/lib/my_robot_description
+[0.978s] running install
+[0.978s] running install_lib
+[0.980s] creating /home/vboxuser/Desktop/ros2_ws/install/my_robot_description/lib/python3.10/site-packages/my_robot_description
+[0.981s] copying /home/vboxuser/Desktop/ros2_ws/build/my_robot_description/build/lib/my_robot_description/__init__.py -> /home/vboxuser/Desktop/ros2_ws/install/my_robot_description/lib/python3.10/site-packages/my_robot_description
+[0.981s] byte-compiling /home/vboxuser/Desktop/ros2_ws/install/my_robot_description/lib/python3.10/site-packages/my_robot_description/__init__.py to __init__.cpython-310.pyc
+[0.981s] running install_data
+[0.981s] creating /home/vboxuser/Desktop/ros2_ws/install/my_robot_description/share/ament_index
+[0.981s] creating /home/vboxuser/Desktop/ros2_ws/install/my_robot_description/share/ament_index/resource_index
+[0.981s] creating /home/vboxuser/Desktop/ros2_ws/install/my_robot_description/share/ament_index/resource_index/packages
+[0.981s] copying resource/my_robot_description -> /home/vboxuser/Desktop/ros2_ws/install/my_robot_description/share/ament_index/resource_index/packages
+[0.982s] copying package.xml -> /home/vboxuser/Desktop/ros2_ws/install/my_robot_description/share/my_robot_description
+[0.982s] running install_egg_info
+[0.982s] Copying ../../build/my_robot_description/my_robot_description.egg-info to /home/vboxuser/Desktop/ros2_ws/install/my_robot_description/lib/python3.10/site-packages/my_robot_description-0.0.0-py3.10.egg-info
+[0.982s] running install_scripts
+[1.012s] writing list of installed files to '/home/vboxuser/Desktop/ros2_ws/build/my_robot_description/install.log'
+[1.046s] Invoked command in '/home/vboxuser/Desktop/ros2_ws/src/my_robot_description' returned '0': PYTHONPATH=/home/vboxuser/Desktop/ros2_ws/build/my_robot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vboxuser/Desktop/ros2_ws/install/my_robot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_description build --build-base /home/vboxuser/Desktop/ros2_ws/build/my_robot_description/build install --record /home/vboxuser/Desktop/ros2_ws/build/my_robot_description/install.log --single-version-externally-managed install_data
